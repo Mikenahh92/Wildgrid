@@ -1,0 +1,18 @@
+{
+  "name": "wildgrid",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Wildgrid — browser-based tick creature simulation (monorepo root; orchestration surface only, no source).",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "engines": {
+    "node": "22"
+  },
+  "scripts": {
+    "build": "npm run build --workspace packages/contracts && npm run build --workspace apps/backend && npm run build --workspace apps/frontend",
+    "test": "npm test --workspace apps/backend && npm test --workspace apps/frontend",
+    "start": "npm run start --workspace apps/backend"
+  }
+}

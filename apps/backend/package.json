@@ -1,0 +1,29 @@
+{
+  "name": "@wildgrid/backend",
+  "version": "0.0.0",
+  "description": "Wildgrid backend — Node 22 + Express. Owns the tick simulation and WebSocket transport (later stories).",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": "22"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "start": "npm run build && node dist/index.js",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@wildgrid/contracts": "0.0.0",
+    "express": "5.3.0",
+    "openai": "7.82.1",
+    "ws": "8.23.4",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@types/express": "5.0.6",
+    "@types/node": "22.20.8",
+    "@types/ws": "8.18.2",
+    "typescript": "5.9.3",
+    "vitest": "4.1.12"
+  }
+}

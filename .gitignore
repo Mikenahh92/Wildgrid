@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+/build/
+
+# Environment / secrets — never commit. `.env.example` is the only sanctioned
+# template (WG-004 scope) and is deliberately whitelisted below.
+.env
+.env.*
+!.env.example
+
+# Synod story worktrees (agent scratch checkouts live inside the repo root)
+.synod-worktrees/
+
+# Logs, caches, OS / editor noise
+*.log
+npm-debug.log*
+.vite/
+coverage/
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

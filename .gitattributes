@@ -1,0 +1,6 @@
+# Normalize line endings in the repository regardless of contributor core.autocrlf.
+* text=auto eol=lf
+
+# Windows-specific helpers must keep CRLF.
+*.bat text eol=crlf
+*.cmd text eol=crlf
